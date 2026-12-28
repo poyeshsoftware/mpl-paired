@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mpl-paired"
+version = "0.1.0"
+description = "Audit matched categorical decisions with annotated Matplotlib transition plots."
+requires-python = ">=3.10"
+dependencies = ["matplotlib>=3.7"]
+classifiers = ["Framework :: Matplotlib", "Topic :: Scientific/Engineering :: Visualization"]
+readme = "README.md"
+license = {file = "LICENSE"}
+
+[tool.setuptools]
+py-modules = ["mpl_paired"]
+
+[project.urls]
+Source = "https://github.com/poyeshsoftware/mpl-paired"

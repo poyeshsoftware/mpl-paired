@@ -1,0 +1,8 @@
+id,label,confidence
+001,pass,0.92
+002,pass,0.85
+003,review,0.60
+004,reject,0.94
+005,reject,0.70
+006,review,
+007,pass,0.72

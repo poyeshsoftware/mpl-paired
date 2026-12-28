@@ -1,0 +1,10 @@
+before,after,count,row_total
+pass,pass,1,2
+pass,review,1,2
+pass,reject,0,2
+review,pass,1,2
+review,review,1,2
+review,reject,0,2
+reject,pass,0,2
+reject,review,1,2
+reject,reject,1,2
